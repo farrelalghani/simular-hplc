@@ -48,7 +48,7 @@ Instrumen laboratorium kimia **High Performance Liquid Chromatography (HPLC)** m
     <td width="50%"><img src="docs/screenshots/hplc-xray.png" alt="Mode X-Ray Sirkulasi Internal"><br><sub><b>Mode X-Ray</b> — Inspeksi transparan alur sirkulasi pipa kapiler dan pompa tekanan tinggi</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/hplc-component.png" alt="Bedah Komponen Kolom Kromatografi"><br><sub><b>Inspeksi Modul</b> — Penjelasan fungsi kolom kromatografi, detektor, dan injektor sampel</sub></td>
+    <td><img src="docs/screenshots/hplc-menu.png" alt="Bedah Komponen Kolom Kromatografi"><br><sub><b>Inspeksi Modul</b> — Penjelasan fungsi kolom kromatografi, detektor, dan injektor sampel</sub></td>
     <td><img src="docs/screenshots/hplc-simulation.png" alt="Simulasi Prosedur Injeksi"><br><sub><b>Simulasi Operasional</b> — Tahapan pembersihan (*purge*) dan injeksi analit kimia</sub></td>
   </tr>
 </table>
